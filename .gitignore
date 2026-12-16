@@ -1,0 +1,20 @@
+# Terraform (.terraform.lock.hcl is meant to be committed)
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+crash.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+
+# OS
+.DS_Store
